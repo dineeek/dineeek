@@ -1,4 +1,4 @@
-<a href="https://dineeek.dev"><img alt="Dino Kliček, Lead Frontend Developer, dineeek.dev" src="assets/banner.png" width="100%" /></a>
+<a href="https://dineeek.dev"><img alt="Dino Kliček, dineeek.dev" src="assets/banner.png" width="100%" /></a>
 
 Lead frontend developer from Croatia. Angular and TypeScript at work. After hours I ship small tools: form controls, browser extensions, an IDE plugin and watch faces.
 
