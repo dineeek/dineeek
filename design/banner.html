@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @font-face {
+        font-family: 'Archivo Variable';
+        font-style: normal;
+        font-display: block;
+        font-weight: 100 900;
+        font-stretch: 62% 125%;
+        src: url('../../dineeek.dev/node_modules/@fontsource-variable/archivo/files/archivo-latin-ext-wdth-normal.woff2') format('woff2-variations');
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      
+      @font-face {
+        font-family: 'Archivo Variable';
+        font-style: normal;
+        font-display: block;
+        font-weight: 100 900;
+        font-stretch: 62% 125%;
+        src: url('../../dineeek.dev/node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2') format('woff2-variations');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      
+      @font-face {
+        font-family: 'Figtree Variable';
+        font-style: normal;
+        font-display: block;
+        font-weight: 300 900;
+        src: url('../../dineeek.dev/node_modules/@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2') format('woff2-variations');
+      }
+      
+      @font-face {
+        font-family: 'JetBrains Mono Variable';
+        font-style: normal;
+        font-display: block;
+        font-weight: 100 800;
+        src: url('../../dineeek.dev/node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2') format('woff2-variations');
+      }
+      
+      :root {
+        --paper: #f2eee3;
+        --ink: #2a2913;
+        --ink-muted: #666045;
+        --olive: #4a4124;
+        --olive-deep: #3a331b;
+        --cream: #f2eee3;
+        --cream-muted: #cfc8b2;
+        --lime: #cfdc5a;
+      }
+      
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      
+      html,
+      body {
+        background: transparent;
+      }
+      
+      body {
+        width: 896px;
+        font-family: 'Figtree Variable', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      
+      .display {
+        font-family: 'Archivo Variable', sans-serif;
+        font-weight: 800;
+        font-stretch: 125%;
+        letter-spacing: -0.05em;
+        line-height: 0.82;
+      }
+      
+      .mono {
+        font-family: 'JetBrains Mono Variable', monospace;
+      }
+    </style>
+    <style>
+      .stage {
+        position: relative;
+        width: 896px;
+        height: 384px;
+        overflow: hidden;
+        border-radius: 24px;
+        color: var(--cream);
+        background: radial-gradient(ellipse 45% 90% at 44% 25%, #574d2d 0%, #4a4124 35%, #2b2511 75%, #1a1605 100%);
+      }
+
+      h1 {
+        position: absolute;
+        inset: 152px 36px auto;
+        display: flex;
+        justify-content: space-between;
+        font-size: 107.5px;
+      }
+
+      .person {
+        position: absolute;
+        top: 9px;
+        left: 191px;
+        width: 394px;
+        mask-image: radial-gradient(ellipse 58% 62% at 50% 38%, #000 70%, transparent 100%);
+      }
+
+      .fade {
+        position: absolute;
+        inset: auto 0 0;
+        height: 40%;
+        background: linear-gradient(to top, rgb(58 51 27 / 0.9), transparent);
+      }
+
+      .role,
+      .site {
+        position: absolute;
+        bottom: 26px;
+        font-size: 22px;
+        font-weight: 500;
+      }
+
+      .role {
+        left: 36px;
+      }
+
+      .site {
+        right: 36px;
+        color: var(--lime);
+        font-size: 19px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <h1 class="display"><span>Dino</span><span>Kliček</span></h1>
+      <img class="person" src="../../dineeek.dev/src/assets/dino-klicek-cutout.png" alt="" />
+      <div class="fade"></div>
+      <p class="role">Lead Frontend Developer</p>
+      <p class="site mono">dineeek.dev</p>
+    </div>
+  </body>
+</html>
