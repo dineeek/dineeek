@@ -66,6 +66,7 @@ Articles on Angular, on [Medium](https://medium.com/@dineeek). The code each one
 |-|-|
 | **Maintaining** | [ngx-libs-workspace](https://github.com/dineeek/ngx-libs-workspace), keeping the five controls current with Angular Signal Forms. |
 | **Building** | A platform for volunteer fire departments, with public websites and an admin app, for my own department and the city fire association. Angular, Nx and Supabase. |
+| **Client work** | [Harmonija](https://harmonija-savjetovanje.hr/), the website of a psychotherapy and neurofeedback practice in Velika Gorica, launched in December 2026. It runs on Astro and Cloudflare, and the owner edits the text, prices and blog posts in Pages CMS. |
 | **Exploring** | Zoneless Angular, and where AI-assisted development saves time versus where a generator like the scaffolder does it cheaper. |
 
 ## Stack
