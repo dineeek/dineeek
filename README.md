@@ -9,7 +9,7 @@ Lead frontend developer from Croatia. Angular and TypeScript at work. After hour
 <table>
   <tr>
     <td width="240"><a href="https://github.com/dineeek/ng-nx-scaffolder"><img src="assets/thumb-scaffolder.png" width="220" alt="Scaffolder preview dialog" /></a></td>
-    <td><b><a href="https://github.com/dineeek/ng-nx-scaffolder">Angular/Nx Scaffolder</a></b> &nbsp; <a href="https://plugins.jetbrains.com/plugin/31141-angular-nx-scaffolder"><img src="https://img.shields.io/jetbrains/plugin/v/31141?label=Marketplace" alt="JetBrains Marketplace" /></a><br/><br/>IntelliJ and WebStorm plugin that scaffolds Angular and Nx libraries with standalone components, <code>inject()</code> and signalStore already wired. Written in Kotlin.</td>
+    <td><b><a href="https://github.com/dineeek/ng-nx-scaffolder">Angular/Nx Scaffolder</a></b> &nbsp; <a href="https://plugins.jetbrains.com/plugin/31141-angular-nx-scaffolder"><img src="https://img.shields.io/jetbrains/plugin/v/31141?label=Marketplace" alt="JetBrains Marketplace" /></a> <a href="https://plugins.jetbrains.com/plugin/31141-angular-nx-scaffolder"><img src="https://img.shields.io/jetbrains/plugin/d/31141?label=Downloads" alt="JetBrains Marketplace downloads" /></a><br/><br/>IntelliJ and WebStorm plugin that scaffolds Angular and Nx libraries with standalone components, <code>inject()</code> and signalStore already wired. Written in Kotlin.</td>
   </tr>
   <tr>
     <td width="240"><a href="https://github.com/dineeek/ngx-libs-workspace"><img src="assets/thumb-ngx-libs.png" width="220" alt="Numeric range form field" /></a></td>
