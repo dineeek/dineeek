@@ -41,11 +41,11 @@ Five Garmin Connect IQ watch faces written in Monkey C, all free on the Connect 
 
 ## Angular libraries
 
-| Library | What it does | npm |
+| Library | What it does | npm downloads |
 |-|-|-|
-| [ngx-numeric-range-form-field](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-numeric-range-form-field) | Two number inputs with one value, and validators for order, bounds, completeness and span. My most used library. | [![npm](https://img.shields.io/npm/dy/ngx-numeric-range-form-field?label=downloads)](https://www.npmjs.com/package/ngx-numeric-range-form-field) |
-| [ngx-session-timeout](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-session-timeout) | Warns an idle user with a countdown and signs out all tabs at once. It stays correct after a reload and after the computer wakes up. | [![npm](https://img.shields.io/npm/v/ngx-session-timeout)](https://www.npmjs.com/package/ngx-session-timeout) |
-| [ngx-time-ago-pipes](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-time-ago-pipes) | Texts such as "5 minutes ago" and "2 days, 4 hours" that update themselves, in every language of the browser. For Angular 16 and later. | [![npm](https://img.shields.io/npm/v/ngx-time-ago-pipes)](https://www.npmjs.com/package/ngx-time-ago-pipes) |
+| [ngx-numeric-range-form-field](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-numeric-range-form-field) | Two number inputs with one value, and validators for order, bounds, completeness and span. My most used library. | [![npm downloads](https://img.shields.io/npm/dy/ngx-numeric-range-form-field?label=)](https://www.npmjs.com/package/ngx-numeric-range-form-field) |
+| [ngx-session-timeout](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-session-timeout) | Warns an idle user with a countdown and signs out all tabs at once. It stays correct after a reload and after the computer wakes up. | [![npm downloads](https://img.shields.io/npm/dy/ngx-session-timeout?label=)](https://www.npmjs.com/package/ngx-session-timeout) |
+| [ngx-time-ago-pipes](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-time-ago-pipes) | Texts such as "5 minutes ago" and "2 days, 4 hours" that update themselves, in every language of the browser. For Angular 16 and later. | [![npm downloads](https://img.shields.io/npm/dy/ngx-time-ago-pipes?label=)](https://www.npmjs.com/package/ngx-time-ago-pipes) |
 
 More: [ngx-pass-code](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-pass-code) · [ngx-phone-form-field](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-phone-form-field) · [ngx-time-range-form-field](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-time-range-form-field) · [ngx-chips-field](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-chips-field) · [ngx-overflow-tooltip](https://github.com/dineeek/ngx-libs-workspace/tree/main/libs/ngx-overflow-tooltip)
 
