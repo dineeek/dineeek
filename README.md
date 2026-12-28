@@ -20,6 +20,10 @@ Lead frontend developer from Croatia. Angular and TypeScript at work. After hour
     <td><b><a href="https://github.com/dineeek/hep-bez-struje">hep-bez-struje</a></b> &nbsp; <a href="https://chromewebstore.google.com/detail/hep-bez-struje/hahhmkkofmofnadefiadmpmcencoaljf"><img src="https://img.shields.io/chrome-web-store/v/hahhmkkofmofnadefiadmpmcencoaljf?label=Chrome%20Web%20Store" alt="Chrome Web Store" /></a><br/><br/>Chrome extension that lists planned and unplanned power outages in Croatia, scraped from the HEP site. It opens with the answer for the streets you save and checks in the background every three hours. React and TypeScript.</td>
   </tr>
   <tr>
+    <td width="240"><a href="https://github.com/dineeek/drzavni-natjecaji"><img src="assets/thumb-natjecaji.png" width="220" alt="Matching civil service jobs in the extension popup" /></a></td>
+    <td><b><a href="https://github.com/dineeek/drzavni-natjecaji">drzavni-natjecaji</a></b> &nbsp; <a href="https://github.com/dineeek/drzavni-natjecaji/releases"><img src="https://img.shields.io/github/v/release/dineeek/drzavni-natjecaji?label=Release&cacheSeconds=3600" alt="Release" /></a><br/><br/>Chrome extension that puts the Croatian civil service jobs that fit you on top, with the pay in euros and deadline reminders. It reads the official job site, and one of its tests compares each job in the popup with the official record. React and TypeScript.</td>
+  </tr>
+  <tr>
     <td width="240"><a href="https://github.com/dineeek/najbrzi-prst"><img src="assets/thumb-najbrzi.png" width="220" alt="Countdown panel on a page" /></a></td>
     <td><b><a href="https://github.com/dineeek/najbrzi-prst">najbrzi-prst</a></b> &nbsp; <a href="https://github.com/dineeek/najbrzi-prst/releases"><img src="https://img.shields.io/github/v/release/dineeek/najbrzi-prst?label=Release&cacheSeconds=3600" alt="Release" /></a><br/><br/>Chrome extension that clicks a chosen button at an exact server-synced second. Made for Croatian public calls where funds go by order of receipt.</td>
   </tr>
