@@ -21,7 +21,7 @@ Lead frontend developer from Croatia. Angular and TypeScript at work. After hour
   </tr>
   <tr>
     <td width="240"><a href="https://github.com/dineeek/drzavni-natjecaji"><img src="assets/thumb-natjecaji.png" width="220" alt="Matching civil service jobs in the extension popup" /></a></td>
-    <td><b><a href="https://github.com/dineeek/drzavni-natjecaji">drzavni-natjecaji</a></b> &nbsp; <a href="https://github.com/dineeek/drzavni-natjecaji/releases"><img src="https://img.shields.io/github/v/release/dineeek/drzavni-natjecaji?label=Release&cacheSeconds=3600" alt="Release" /></a><br/><br/>Chrome extension that puts the Croatian civil service jobs that fit you on top, with the pay in euros and deadline reminders. It reads the official job site, and one of its tests compares each job in the popup with the official record. React and TypeScript.</td>
+    <td><b><a href="https://github.com/dineeek/drzavni-natjecaji">drzavni-natjecaji</a></b> &nbsp; <a href="https://chromewebstore.google.com/detail/ecgpbbgkegbikflfbhamkdcehnkbgnhf"><img src="https://img.shields.io/chrome-web-store/v/ecgpbbgkegbikflfbhamkdcehnkbgnhf?label=Chrome%20Web%20Store" alt="Chrome Web Store" /></a><br/><br/>Chrome extension that puts the Croatian civil service jobs that fit you on top, with the pay in euros and deadline reminders. It reads the official job site, and one of its tests compares each job in the popup with the official record. React and TypeScript.</td>
   </tr>
   <tr>
     <td width="240"><a href="https://github.com/dineeek/najbrzi-prst"><img src="assets/thumb-najbrzi.png" width="220" alt="Countdown panel on a page" /></a></td>
@@ -31,17 +31,18 @@ Lead frontend developer from Croatia. Angular and TypeScript at work. After hour
 
 ## Watch faces
 
-Five Garmin Connect IQ watch faces written in Monkey C, all free on the Connect IQ Store.
+Six Garmin Connect IQ watch faces written in Monkey C, all free on the Connect IQ Store.
 
 <p>
   <a href="https://apps.garmin.com/apps/e0102553-c78b-4920-846a-f5e0e6856d7a"><img src="assets/face-noir-aurum.png" width="128" alt="Noir Aurum on the Connect IQ Store" /></a>&nbsp;
   <a href="https://apps.garmin.com/apps/84d9bfad-5ad2-4bf7-9ecd-db2e78d97d4f"><img src="assets/face-croata.png" width="128" alt="Croata on the Connect IQ Store" /></a>&nbsp;
   <a href="https://apps.garmin.com/apps/43cee8c1-fc22-4e85-abe9-3ad173c551d8"><img src="assets/face-console.png" width="128" alt="Console on the Connect IQ Store" /></a>&nbsp;
   <a href="https://apps.garmin.com/apps/efa0c3b7-c90b-4129-94c5-21092b218940"><img src="assets/face-jelena.png" width="128" alt="Jelena on the Connect IQ Store" /></a>&nbsp;
-  <a href="https://apps.garmin.com/apps/8ff22a82-d337-47a9-b113-5b65315a7db9"><img src="assets/face-azimuth.png" width="128" alt="Azimuth on the Connect IQ Store" /></a>
+  <a href="https://apps.garmin.com/apps/8ff22a82-d337-47a9-b113-5b65315a7db9"><img src="assets/face-azimuth.png" width="128" alt="Azimuth on the Connect IQ Store" /></a>&nbsp;
+  <a href="https://apps.garmin.com/apps/33fce33f-d85d-41ae-8240-168e8159a005"><img src="assets/face-whoami.png" width="128" alt="whoami on the Connect IQ Store" /></a>
 </p>
 
-[Noir Aurum](https://apps.garmin.com/apps/e0102553-c78b-4920-846a-f5e0e6856d7a) · [Croata](https://apps.garmin.com/apps/84d9bfad-5ad2-4bf7-9ecd-db2e78d97d4f) · [Console](https://apps.garmin.com/apps/43cee8c1-fc22-4e85-abe9-3ad173c551d8) · [Jelena](https://apps.garmin.com/apps/efa0c3b7-c90b-4129-94c5-21092b218940) · [Azimuth](https://apps.garmin.com/apps/8ff22a82-d337-47a9-b113-5b65315a7db9)
+[Noir Aurum](https://apps.garmin.com/apps/e0102553-c78b-4920-846a-f5e0e6856d7a) · [Croata](https://apps.garmin.com/apps/84d9bfad-5ad2-4bf7-9ecd-db2e78d97d4f) · [Console](https://apps.garmin.com/apps/43cee8c1-fc22-4e85-abe9-3ad173c551d8) · [Jelena](https://apps.garmin.com/apps/efa0c3b7-c90b-4129-94c5-21092b218940) · [Azimuth](https://apps.garmin.com/apps/8ff22a82-d337-47a9-b113-5b65315a7db9) · [whoami](https://apps.garmin.com/apps/33fce33f-d85d-41ae-8240-168e8159a005)
 
 ## Angular libraries
 
